@@ -1,0 +1,6 @@
+product_id,product_name,category,list_price,active
+P-100,Analytics Starter,Software,49.0,True
+P-200,Automation Pack,Software,89.0,True
+P-300,Forecasting Add-on,Software,129.0,True
+P-400,Training Session,Service,199.0,True
+P-500,Legacy Import,Service,149.0,False

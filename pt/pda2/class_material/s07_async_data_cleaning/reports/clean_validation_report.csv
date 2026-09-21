@@ -1,0 +1,12 @@
+rule,passes
+clean order_id is unique,True
+clean customer_id is present,True
+clean restaurant_id exists,True
+clean city is known,True
+clean status is known,True
+clean payment method is known,True
+clean order timestamps are present,True
+clean order amounts are positive,True
+clean item counts are positive,True
+clean ratings are valid or missing,True
+clean delivery minutes are 0 to 180 when present,True

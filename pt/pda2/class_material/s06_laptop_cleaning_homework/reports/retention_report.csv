@@ -1,0 +1,5 @@
+stage,rows
+raw,1303
+after dropping blank rows and exact duplicates,1273
+clean,1254
+quarantine,19

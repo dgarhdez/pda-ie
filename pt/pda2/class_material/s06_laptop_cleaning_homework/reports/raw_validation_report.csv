@@ -1,0 +1,9 @@
+rule,issue_count,status
+missing_required,3,Fail
+invalid_price,0,Pass
+invalid_inch_size,10,Fail
+invalid_ram,0,Pass
+invalid_weight,8,Fail
+missing_resolution,0,Pass
+invalid_total_storage,1,Fail
+unknown_os_family,0,Pass

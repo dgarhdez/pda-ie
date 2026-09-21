@@ -1,0 +1,5 @@
+status,orders,avg_order_amount
+Delivered,107,42.32504672897196
+Cancelled,20,41.554
+Refunded,15,47.14
+In Transit,9,42.95666666666667

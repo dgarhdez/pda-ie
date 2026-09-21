@@ -1,0 +1,47 @@
+[
+  {
+    "movie_id": 550,
+    "title": "Fight Club",
+    "release_date": "1999-10-15",
+    "runtime": 139,
+    "rating": 8.438,
+    "genres": [
+      "Drama",
+      "Thriller"
+    ]
+  },
+  {
+    "movie_id": 603,
+    "title": "The Matrix",
+    "release_date": "1999-03-31",
+    "runtime": 136,
+    "rating": 8.237,
+    "genres": [
+      "Action",
+      "Science Fiction"
+    ]
+  },
+  {
+    "movie_id": 680,
+    "title": "Pulp Fiction",
+    "release_date": "1994-09-10",
+    "runtime": 154,
+    "rating": 8.486,
+    "genres": [
+      "Thriller",
+      "Crime",
+      "Comedy"
+    ]
+  },
+  {
+    "movie_id": 238,
+    "title": "The Godfather",
+    "release_date": "1972-03-14",
+    "runtime": 175,
+    "rating": 8.687,
+    "genres": [
+      "Drama",
+      "Crime"
+    ]
+  }
+]

@@ -1,0 +1,5 @@
+Project summary:
+
+- raw data lives in data/raw
+- cleaned data will live in data/clean
+- reports live in reports

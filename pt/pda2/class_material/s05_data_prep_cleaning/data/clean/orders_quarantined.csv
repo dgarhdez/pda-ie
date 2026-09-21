@@ -1,0 +1,10 @@
+order_id,customer_id,product_id,order_date,quantity,order_total,status,sales_channel,missing_order_date,missing_order_total,invalid_quantity,invalid_order_total,unknown_status,unknown_customer,unknown_product,inactive_completed_product,signup_date,order_before_signup
+50004,1004,P-100,2024-02-25,2,98.0,Completed,web,False,False,False,False,False,False,False,False,2024-03-01,True
+50006,1006,P-200,2024-04-06,1,-89.0,Completed,web,False,False,False,True,False,False,False,False,2024-04-04,False
+50008,1008,P-999,2024-05-07,1,59.0,Completed,web,False,False,False,False,False,False,True,False,2024-05-02,False
+50009,1009,P-500,2024-05-28,1,149.0,Completed,sales,False,False,False,False,False,False,False,True,2024-05-20,False
+50010,1010,P-100,,1,49.0,Pending,web,True,False,False,False,False,False,False,False,2024-06-07,False
+50013,1013,P-300,2024-07-10,0,0.0,Completed,web,False,False,True,True,False,False,False,False,2024-07-05,False
+50018,1018,P-300,2024-08-30,1,,Completed,partner,False,True,False,False,False,False,False,False,2024-08-27,False
+50021,9999,P-100,2024-09-20,1,49.0,Completed,web,False,False,False,False,False,True,False,False,,False
+50022,1002,P-100,2024-02-20,1,49.0,,web,False,False,False,False,True,False,False,False,2024-02-08,False

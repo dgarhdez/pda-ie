@@ -1,0 +1,9 @@
+restaurant_id,restaurant_name,city,cuisine,active
+R-101,North Kitchen,Madrid,Spanish,True
+R-102,Green Spoon,Barcelona,Vegetarian,True
+R-103,Noodle Lab,Valencia,Asian,True
+R-104,Fire Crust,Seville,Pizza,True
+R-105,Harbor Bites,Bilbao,Seafood,True
+R-106,Old Town Grill,Madrid,Burgers,False
+R-107,Curry Corner,Barcelona,Indian,True
+R-108,Taco Station,Valencia,Mexican,True

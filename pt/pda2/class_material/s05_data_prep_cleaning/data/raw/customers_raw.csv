@@ -1,0 +1,22 @@
+customer_id,name,email,age,country,subscription_tier,signup_date
+1001,Ava Martin,ava.martin@example.com,34.0,Spain,Premium,2024-01-12
+1002,Leo Torres,leo.torres@example.com,41.0,ES,basic,2024-02-08
+1003,Maya Chen,maya.chen@example.com,,United States,Enterprise,2024-02-14
+1004,Noah Smith,noah.smith@example.com,29.0,US,Premium ,2024-03-01
+1005,Sara Gomez,,52.0,spain,Basic,2024-03-17
+1006,Iris Novak,iris.novak@example.com,-4.0,Germany,Premium,2024-04-04
+1007,Omar Diallo,omar.diallo@example.com,67.0,France,enterprise,2024-04-19
+1008,Nina Rossi,nina.rossi@example.com,23.0,Italy,Trial,2024-05-02
+1009,Eli Brown,eli.brown@example.com,38.0,United Kingdom,Basic,2024-05-20
+1010,Lina Costa,lina.costa@example.com,44.0,UK,Premium,2024-06-07
+1011,Mateo Ruiz,mateo.ruiz@example.com,151.0,Portugal,Basic,2024-06-11
+1012,Zoe Wilson,zoe.wilson@example.com,31.0,USA,Premium,2024-06-23
+1013,Ben Clark,ben.clark@example.com,27.0,Spain,premium,2024-07-05
+1014,Emma Hall,emma.hall@example.com,,France,Basic,2024-07-12
+1015,Kai Becker,kai.becker@example.com,36.0,DE,Enterprise,2024-07-22
+1016,Ana Silva,ana.silva@example.com,48.0,Portugal,Basic,2024-08-02
+1017,Tom Evans,tom.evans@example.com,19.0,Britain,Premium,2024-08-15
+1018,Mila Laurent,mila.laurent@example.com,55.0,FR,Enterprise,2024-08-27
+1019,Sam Adams,sam.adams@example.com,33.0,United States,Basic,2024-09-03
+1020,Luca Ricci,luca.ricci@example.com,46.0,Italy,Premium,2024-09-14
+1012,Zoe Wilson,zoe.wilson.alt@example.com,31.0,USA,Premium,2024-06-23

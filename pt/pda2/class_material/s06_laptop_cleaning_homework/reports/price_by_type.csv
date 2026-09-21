@@ -1,0 +1,7 @@
+type_name,laptops,median_price,median_ram_gb,median_storage_gb
+Workstation,28,108102.456,8.0,256.0
+Ultrabook,185,79866.72,8.0,256.0
+Gaming,202,79008.1128,16.0,1152.0
+2 in 1 Convertible,115,63882.72,8.0,256.0
+Notebook,700,37002.6936,6.0,500.0
+Netbook,24,18514.800000000003,4.0,32.0

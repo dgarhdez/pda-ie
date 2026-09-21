@@ -1,0 +1,17 @@
+rule,issue_count,severity,status,recommended_action
+order_id is present,0,High,Pass,Quarantine missing identifiers
+customer_id is present,6,Medium,Fail,Quarantine for customer-level analytics
+order_id is unique,2,High,Fail,Quarantine conflicting duplicate keys
+restaurant_id exists in lookup,2,High,Fail,Quarantine unknown restaurants
+city is standardized,2,Medium,Fail,Map known variants or quarantine unknown cities
+status is standardized,10,High,Fail,Map known variants or quarantine unknown statuses
+payment method is standardized,2,Medium,Fail,Map known variants or quarantine unknown payments
+order timestamp is parseable,2,High,Fail,Quarantine missing order dates
+order amount is present,3,High,Fail,Quarantine missing revenue values
+items_count is at least 1,2,High,Fail,Quarantine impossible item counts
+order_amount is positive,1,High,Fail,Quarantine non-positive revenue values
+fees and discounts are non-negative,3,Medium,Fail,Quarantine impossible fee/discount rows
+ratings are 1 to 5 when present,2,Medium,Fail,Set invalid ratings aside before rating analysis
+delivered orders have delivered timestamps,1,High,Fail,Quarantine delivered orders without delivery time
+delivery time is not negative,1,High,Fail,Quarantine chronology errors
+delivery time is within 180 minutes,1,Medium,Fail,Quarantine operational outliers for this analysis

@@ -1,0 +1,5 @@
+has_ssd,has_hdd,laptops,median_price,median_storage_gb
+True,True,194,74458.8,1280.0
+True,False,614,63722.880000000005,256.0
+False,True,364,31861.44,1024.0
+False,False,82,18754.56,32.0

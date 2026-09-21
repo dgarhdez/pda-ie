@@ -93,6 +93,8 @@ Advanced topics building on PDA1:
 - Clear markdown explanations between code cells
 - Progressive examples (simple to complex)
 - Include expected outputs for verification
+- **Display results by executing variables, not by using `print()`**. In code cells, prefer placing the variable or expression as the last line so Jupyter displays it natively. Use markdown cells for any textual explanations or commentary instead of `print()` strings.
+- When multiple results need to be shown from one cell, assign them to variables and display in separate cells, or use a DataFrame/Series that Jupyter renders nicely.
 
 ## Homework Assignments
 - Provide both unsolved and `_solved` versions

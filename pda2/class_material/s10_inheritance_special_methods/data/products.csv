@@ -1,0 +1,151 @@
+product_id,name,category,subcategory,price,stock,supplier
+P001,Wireless Mouse,Electronics,Peripherals,29.99,150,TechSupply Co
+P002,Mechanical Keyboard,Electronics,Peripherals,89.99,75,TechSupply Co
+P003,USB-C Hub,Electronics,Accessories,45.99,200,ConnectPro
+P004,27" Monitor,Electronics,Displays,299.99,30,TechSupply Co
+P005,Webcam HD,Electronics,Peripherals,59.99,120,ConnectPro
+P006,Laptop Stand,Office,Furniture,34.99,180,WorkSpace Inc
+P007,Ergonomic Chair,Office,Furniture,249.99,25,WorkSpace Inc
+P008,Standing Desk,Office,Furniture,449.99,15,WorkSpace Inc
+P009,Desk Lamp,Office,Lighting,24.99,220,WorkSpace Inc
+P010,Monitor Arm,Office,Accessories,79.99,90,WorkSpace Inc
+P011,Notebook A5,Stationery,Paper,4.99,500,OfficeBasics
+P012,Gel Pens Set,Stationery,Writing,12.99,300,OfficeBasics
+P013,Sticky Notes,Stationery,Paper,3.49,450,OfficeBasics
+P014,Whiteboard,Stationery,Boards,39.99,60,OfficeBasics
+P015,Markers Set,Stationery,Writing,8.99,280,OfficeBasics
+P016,Wireless Earbuds,Electronics,Audio,79.99,100,AudioMax
+P017,Bluetooth Speaker,Electronics,Audio,49.99,85,AudioMax
+P018,Noise Cancelling Headphones,Electronics,Audio,199.99,45,AudioMax
+P019,USB Microphone,Electronics,Audio,69.99,70,AudioMax
+P020,Audio Interface,Electronics,Audio,149.99,35,AudioMax
+P021,External SSD 1TB,Electronics,Storage,89.99,110,DataStore Ltd
+P022,USB Flash Drive 64GB,Electronics,Storage,14.99,350,DataStore Ltd
+P023,Memory Card 128GB,Electronics,Storage,24.99,200,DataStore Ltd
+P024,Portable HDD 2TB,Electronics,Storage,69.99,80,DataStore Ltd
+P025,NAS Server,Electronics,Storage,399.99,20,DataStore Ltd
+P026,Desk Organizer,Office,Accessories,19.99,160,WorkSpace Inc
+P027,Filing Cabinet,Office,Furniture,129.99,40,WorkSpace Inc
+P028,Bookshelf,Office,Furniture,89.99,55,WorkSpace Inc
+P029,Cork Board,Office,Boards,29.99,95,WorkSpace Inc
+P030,Paper Shredder,Office,Equipment,79.99,65,WorkSpace Inc
+P031,Printer Paper 500ct,Stationery,Paper,9.99,400,OfficeBasics
+P032,Envelopes 100ct,Stationery,Paper,7.99,250,OfficeBasics
+P033,Binder Clips,Stationery,Supplies,5.99,380,OfficeBasics
+P034,Stapler,Stationery,Supplies,11.99,190,OfficeBasics
+P035,Tape Dispenser,Stationery,Supplies,6.99,220,OfficeBasics
+P036,Wireless Charger,Electronics,Accessories,24.99,175,ConnectPro
+P037,Phone Stand,Electronics,Accessories,14.99,240,ConnectPro
+P038,Cable Management Kit,Electronics,Accessories,19.99,130,ConnectPro
+P039,Power Strip,Electronics,Accessories,29.99,160,ConnectPro
+P040,Surge Protector,Electronics,Accessories,39.99,95,ConnectPro
+P041,Desk Mat,Office,Accessories,24.99,140,WorkSpace Inc
+P042,Wrist Rest,Office,Accessories,17.99,185,WorkSpace Inc
+P043,Footrest,Office,Furniture,44.99,70,WorkSpace Inc
+P044,Privacy Screen,Office,Accessories,49.99,55,WorkSpace Inc
+P045,Cable Tray,Office,Accessories,34.99,100,WorkSpace Inc
+P046,Highlighters Set,Stationery,Writing,6.99,320,OfficeBasics
+P047,Correction Tape,Stationery,Writing,3.99,260,OfficeBasics
+P048,Pencil Case,Stationery,Supplies,8.99,175,OfficeBasics
+P049,Ruler Set,Stationery,Supplies,4.49,290,OfficeBasics
+P050,Calculator,Stationery,Equipment,15.99,145,OfficeBasics
+P051,Smart Watch,Electronics,Wearables,199.99,60,TechSupply Co
+P052,Fitness Tracker,Electronics,Wearables,79.99,90,TechSupply Co
+P053,VR Headset,Electronics,Gaming,349.99,25,TechSupply Co
+P054,Gaming Mouse,Electronics,Gaming,59.99,110,TechSupply Co
+P055,Gaming Keyboard,Electronics,Gaming,119.99,65,TechSupply Co
+P056,Mousepad XL,Electronics,Gaming,19.99,200,TechSupply Co
+P057,Controller,Electronics,Gaming,49.99,85,TechSupply Co
+P058,Headset Stand,Electronics,Accessories,24.99,130,AudioMax
+P059,Pop Filter,Electronics,Audio,12.99,160,AudioMax
+P060,Boom Arm,Electronics,Audio,34.99,75,AudioMax
+P061,Acoustic Panels,Office,Accessories,89.99,40,AudioMax
+P062,Green Screen,Office,Equipment,69.99,50,WorkSpace Inc
+P063,Ring Light,Office,Lighting,44.99,95,WorkSpace Inc
+P064,Tripod,Office,Equipment,39.99,80,WorkSpace Inc
+P065,Document Scanner,Office,Equipment,149.99,35,WorkSpace Inc
+P066,Label Maker,Office,Equipment,49.99,70,OfficeBasics
+P067,Planner 2024,Stationery,Paper,18.99,180,OfficeBasics
+P068,Wall Calendar,Stationery,Paper,12.99,150,OfficeBasics
+P069,Index Cards,Stationery,Paper,4.99,280,OfficeBasics
+P070,Clipboard,Stationery,Supplies,7.99,200,OfficeBasics
+P071,Ethernet Cable 10ft,Electronics,Networking,9.99,300,ConnectPro
+P072,WiFi Extender,Electronics,Networking,39.99,85,ConnectPro
+P073,Network Switch,Electronics,Networking,29.99,70,ConnectPro
+P074,Router,Electronics,Networking,79.99,55,ConnectPro
+P075,Powerline Adapter,Electronics,Networking,59.99,45,ConnectPro
+P076,HDMI Cable,Electronics,Cables,14.99,350,ConnectPro
+P077,DisplayPort Cable,Electronics,Cables,17.99,180,ConnectPro
+P078,USB-C Cable,Electronics,Cables,12.99,400,ConnectPro
+P079,Lightning Cable,Electronics,Cables,19.99,250,ConnectPro
+P080,Audio Cable,Electronics,Cables,8.99,220,ConnectPro
+P081,Task Board,Office,Boards,54.99,65,WorkSpace Inc
+P082,Glass Whiteboard,Office,Boards,129.99,30,WorkSpace Inc
+P083,Mobile Whiteboard,Office,Boards,199.99,20,WorkSpace Inc
+P084,Pin Board,Office,Boards,44.99,75,WorkSpace Inc
+P085,Combination Board,Office,Boards,79.99,50,WorkSpace Inc
+P086,Desk Fan,Office,Equipment,29.99,120,WorkSpace Inc
+P087,Space Heater,Office,Equipment,49.99,60,WorkSpace Inc
+P088,Air Purifier,Office,Equipment,99.99,45,WorkSpace Inc
+P089,Humidifier,Office,Equipment,39.99,55,WorkSpace Inc
+P090,Dehumidifier,Office,Equipment,89.99,35,WorkSpace Inc
+P091,Fountain Pen,Stationery,Writing,34.99,80,OfficeBasics
+P092,Mechanical Pencil Set,Stationery,Writing,9.99,210,OfficeBasics
+P093,Art Markers,Stationery,Writing,24.99,95,OfficeBasics
+P094,Brush Pens,Stationery,Writing,14.99,130,OfficeBasics
+P095,Calligraphy Set,Stationery,Writing,29.99,60,OfficeBasics
+P096,Laptop Sleeve,Electronics,Accessories,24.99,170,TechSupply Co
+P097,Tablet Case,Electronics,Accessories,29.99,140,TechSupply Co
+P098,Screen Protector,Electronics,Accessories,9.99,320,TechSupply Co
+P099,Cleaning Kit,Electronics,Accessories,14.99,200,TechSupply Co
+P100,Webcam Cover,Electronics,Accessories,4.99,450,TechSupply Co
+P101,USB Hub 4-Port,Electronics,Accessories,19.99,185,ConnectPro
+P102,Card Reader,Electronics,Accessories,12.99,210,DataStore Ltd
+P103,Docking Station,Electronics,Accessories,149.99,40,TechSupply Co
+P104,KVM Switch,Electronics,Accessories,79.99,35,ConnectPro
+P105,Portable Monitor,Electronics,Displays,229.99,50,TechSupply Co
+P106,Curved Monitor 32",Electronics,Displays,399.99,25,TechSupply Co
+P107,Ultrawide Monitor,Electronics,Displays,549.99,15,TechSupply Co
+P108,Touch Screen Monitor,Electronics,Displays,349.99,20,TechSupply Co
+P109,Drawing Tablet,Electronics,Peripherals,199.99,55,TechSupply Co
+P110,Graphic Tablet,Electronics,Peripherals,79.99,80,TechSupply Co
+P111,Presentation Remote,Electronics,Peripherals,29.99,125,TechSupply Co
+P112,Document Camera,Electronics,Peripherals,149.99,35,TechSupply Co
+P113,Barcode Scanner,Electronics,Peripherals,49.99,70,TechSupply Co
+P114,Thermal Printer,Electronics,Peripherals,129.99,40,TechSupply Co
+P115,Label Printer,Electronics,Peripherals,89.99,55,TechSupply Co
+P116,3D Pen,Electronics,Creative,39.99,65,TechSupply Co
+P117,Soldering Kit,Electronics,Tools,34.99,50,TechSupply Co
+P118,Multimeter,Electronics,Tools,24.99,75,TechSupply Co
+P119,Precision Screwdriver Set,Electronics,Tools,19.99,120,TechSupply Co
+P120,Anti-Static Wrist Strap,Electronics,Tools,7.99,180,TechSupply Co
+P121,Meeting Room Display,Office,Displays,599.99,10,WorkSpace Inc
+P122,Digital Signage,Office,Displays,449.99,12,WorkSpace Inc
+P123,Video Conferencing System,Office,Equipment,799.99,8,WorkSpace Inc
+P124,Speakerphone,Office,Equipment,149.99,40,AudioMax
+P125,Conference Camera,Office,Equipment,299.99,25,TechSupply Co
+P126,Wireless Presenter,Office,Equipment,39.99,90,TechSupply Co
+P127,Laser Pointer,Office,Equipment,14.99,150,OfficeBasics
+P128,Timer Clock,Office,Equipment,24.99,110,OfficeBasics
+P129,Wall Clock,Office,Decor,19.99,140,WorkSpace Inc
+P130,Desk Clock,Office,Decor,29.99,100,WorkSpace Inc
+P131,Photo Frame,Office,Decor,14.99,175,WorkSpace Inc
+P132,Plant Pot,Office,Decor,12.99,200,WorkSpace Inc
+P133,Desk Plant,Office,Decor,24.99,85,WorkSpace Inc
+P134,Wall Art,Office,Decor,39.99,60,WorkSpace Inc
+P135,Motivational Poster,Office,Decor,9.99,220,WorkSpace Inc
+P136,Magazine Rack,Office,Storage,34.99,70,WorkSpace Inc
+P137,File Box,Office,Storage,19.99,130,WorkSpace Inc
+P138,Storage Bin,Office,Storage,14.99,180,WorkSpace Inc
+P139,Drawer Unit,Office,Storage,89.99,45,WorkSpace Inc
+P140,Locker,Office,Storage,149.99,20,WorkSpace Inc
+P141,Letterhead Paper,Stationery,Paper,14.99,160,OfficeBasics
+P142,Resume Paper,Stationery,Paper,11.99,140,OfficeBasics
+P143,Cardstock,Stationery,Paper,8.99,200,OfficeBasics
+P144,Tracing Paper,Stationery,Paper,6.99,120,OfficeBasics
+P145,Graph Paper,Stationery,Paper,5.99,180,OfficeBasics
+P146,Legal Pad,Stationery,Paper,7.99,250,OfficeBasics
+P147,Composition Book,Stationery,Paper,3.99,350,OfficeBasics
+P148,Spiral Notebook,Stationery,Paper,5.49,300,OfficeBasics
+P149,Pocket Notebook,Stationery,Paper,2.99,400,OfficeBasics
+P150,Sketch Pad,Stationery,Paper,9.99,110,OfficeBasics

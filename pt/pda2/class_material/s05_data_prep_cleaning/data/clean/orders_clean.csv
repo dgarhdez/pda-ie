@@ -1,0 +1,14 @@
+order_id,customer_id,product_id,order_date,quantity,order_total,status,sales_channel
+50001,1001,P-100,2024-01-19,1,49.0,Completed,web
+50002,1002,P-200,2024-02-12,1,89.0,Completed,web
+50003,1003,P-300,2024-02-16,1,129.0,Completed,partner
+50005,1005,P-400,2024-03-20,1,199.0,Cancelled,sales
+50007,1007,P-300,2024-04-25,1,129.0,Completed,partner
+50011,1011,P-400,2024-06-16,1,199.0,Completed,sales
+50012,1012,P-200,2024-06-30,1,89.0,Completed,web
+50014,1014,P-100,2024-07-18,1,49.0,Refunded,partner
+50015,1015,P-400,2024-07-29,1,199.0,Completed,sales
+50016,1016,P-100,2024-08-05,2,98.0,Completed,web
+50017,1017,P-200,2024-08-21,1,89.0,Cancelled,web
+50019,1019,P-100,2024-09-09,1,49.0,Completed,web
+50020,1020,P-200,2024-09-18,1,89.0,Completed,web

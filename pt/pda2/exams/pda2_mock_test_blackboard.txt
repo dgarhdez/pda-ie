@@ -1,0 +1,2 @@
+MC	What is the value of <code>result</code>?<br><pre><code>date = pd.Timestamp("2025-04-15 10:30")<br>result = date.quarter</code></pre>	<code>1</code>	incorrect	<code>2</code>	correct	<code>3</code>	incorrect	<code>4</code>	incorrect
+MA	Which entries belong in the query parameters for the Open-Meteo geocoding request shown in class?	<code>"name": "Madrid"</code>	correct	<code>"count": 3</code>	correct	<code>"format": "json"</code>	correct	<code>"forecast_days": 1</code>	incorrect

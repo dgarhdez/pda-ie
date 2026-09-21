@@ -1,0 +1,9 @@
+rule,passes
+no missing values in required clean columns,True
+price is positive,True
+screen size is 10 to 20 inches,True
+ram is 1 to 128 GB,True
+weight is 0.5 to 6 kg,True
+screen resolution was extracted,True
+total storage is positive,True
+os family is known,True

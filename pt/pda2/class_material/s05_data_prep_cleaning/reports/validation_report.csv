@@ -1,0 +1,13 @@
+rule,issue_count,severity,status,examples,recommended_action
+customers: expected columns are present,0,High,Pass,,Stop and fix export schema
+customers: customer_id is unique,1,High,Fail,[1012],Resolve conflicting customer records
+customers: age is between 18 and 100 or missing,2,Medium,Fail,"[1006, 1011]",Set invalid ages to missing before imputation
+customers: subscription tier is known,1,Medium,Fail,[1008],Map known variants; review unknown tiers
+orders: order_id is unique,0,High,Pass,,Drop exact duplicates; investigate conflicting duplicates
+orders: status is known,1,Medium,Fail,[50022],Map known variants; exclude unknown statuses from revenue analysis
+orders: quantity is positive,1,High,Fail,[50013],Exclude from revenue analysis until corrected
+orders: order_total is positive when present,2,High,Fail,"[50006, 50013]",Exclude from revenue analysis until corrected
+orders: customer_id exists in customers,1,High,Fail,[50021],Quarantine orphan orders
+orders: product_id exists in products,1,High,Fail,[50008],Quarantine orders with unknown products
+orders: completed orders use active products,1,Medium,Fail,[50009],Quarantine from current revenue analysis or confirm legacy product policy
+orders: order_date is on or after signup_date,1,High,Fail,[50004],Quarantine chronology errors

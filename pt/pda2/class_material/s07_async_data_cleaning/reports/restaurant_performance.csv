@@ -1,0 +1,9 @@
+restaurant_id,restaurant_name,cuisine,delivered_orders,revenue,avg_rating,avg_delivery_minutes
+R-101,North Kitchen,Spanish,23,1046.18,3.739130434782609,44.608695652173914
+R-102,Green Spoon,Vegetarian,17,667.3100000000001,3.2941176470588234,50.76470588235294
+R-107,Curry Corner,Indian,14,628.85,3.7857142857142856,48.5
+R-103,Noodle Lab,Asian,12,567.44,4.0,57.0
+R-105,Harbor Bites,Seafood,16,553.8100000000001,3.933333333333333,46.8125
+R-104,Fire Crust,Pizza,10,458.32,4.111111111111111,50.3
+R-108,Taco Station,Mexican,8,323.97,4.166666666666667,41.0
+R-106,Old Town Grill,Burgers,7,282.9,4.166666666666667,60.0

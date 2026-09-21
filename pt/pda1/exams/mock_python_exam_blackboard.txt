@@ -1,0 +1,2 @@
+MC	What is the value of <code>result</code>?<br><pre><code>numbers = [2, 4, 6, 8]<br>result = numbers[1] + numbers[-1]</code></pre>	<code>6</code>	incorrect	<code>10</code>	incorrect	<code>12</code>	correct	<code>14</code>	incorrect
+MA	Select all expressions that evaluate to <code>True</code>.	<code>"Data" in "Data Analysis"</code>	correct	<code>len([1, 2, 3]) == 4</code>	incorrect	<code>10 % 3 == 1</code>	correct	<code>bool("")</code>	incorrect

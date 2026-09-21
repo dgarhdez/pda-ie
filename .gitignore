@@ -75,6 +75,7 @@ celerybeat.pid
 
 # Environments
 .env
+*.env
 .venv
 env/
 venv/
@@ -118,3 +119,7 @@ Thumbs.db
 
 # uv
 .uv/
+
+# Editor/runtime scratch files
+.virtual_documents/
+tmp/

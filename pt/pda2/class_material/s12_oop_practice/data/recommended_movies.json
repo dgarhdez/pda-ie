@@ -1,0 +1,121 @@
+[
+  {
+    "movie_id": 1242898,
+    "title": "Predator: Badlands",
+    "release_date": "2025-11-05",
+    "runtime": 107,
+    "rating": 7.8,
+    "genres": [
+      "Action",
+      "Science Fiction",
+      "Adventure"
+    ]
+  },
+  {
+    "movie_id": 1290821,
+    "title": "Shelter",
+    "release_date": "2026-01-28",
+    "runtime": 107,
+    "rating": 7.684,
+    "genres": [
+      "Action",
+      "Crime",
+      "Thriller"
+    ]
+  },
+  {
+    "movie_id": 1419406,
+    "title": "The Shadow's Edge",
+    "release_date": "2025-08-16",
+    "runtime": 142,
+    "rating": 7.174,
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama",
+      "Thriller"
+    ]
+  },
+  {
+    "movie_id": 1306368,
+    "title": "The Rip",
+    "release_date": "2026-01-13",
+    "runtime": 113,
+    "rating": 7.023,
+    "genres": [
+      "Action",
+      "Thriller",
+      "Crime"
+    ]
+  },
+  {
+    "movie_id": 1168190,
+    "title": "The Wrecking Crew",
+    "release_date": "2026-01-28",
+    "runtime": 124,
+    "rating": 6.765,
+    "genres": [
+      "Action",
+      "Comedy",
+      "Crime"
+    ]
+  },
+  {
+    "movie_id": 1043197,
+    "title": "Dust Bunny",
+    "release_date": "2025-12-11",
+    "runtime": 106,
+    "rating": 6.616,
+    "genres": [
+      "Action",
+      "Fantasy",
+      "Thriller"
+    ]
+  },
+  {
+    "movie_id": 1271895,
+    "title": "96 Minutes",
+    "release_date": "2025-09-05",
+    "runtime": 117,
+    "rating": 6.381,
+    "genres": [
+      "Action",
+      "Crime",
+      "Romance"
+    ]
+  },
+  {
+    "movie_id": 1584215,
+    "title": "The Internship",
+    "release_date": "2026-01-13",
+    "runtime": 91,
+    "rating": 6.027,
+    "genres": [
+      "Action"
+    ]
+  },
+  {
+    "movie_id": 1601243,
+    "title": "Oscar Shaw",
+    "release_date": "2026-01-09",
+    "runtime": 93,
+    "rating": 5.833,
+    "genres": [
+      "Action",
+      "Crime",
+      "Thriller"
+    ]
+  },
+  {
+    "movie_id": 1310568,
+    "title": "Murder at the Embassy",
+    "release_date": "2025-11-14",
+    "runtime": 90,
+    "rating": 5.517,
+    "genres": [
+      "Mystery",
+      "Thriller",
+      "Action"
+    ]
+  }
+]

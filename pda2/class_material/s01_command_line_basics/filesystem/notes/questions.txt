@@ -1,0 +1,6 @@
+Questions to answer:
+
+1. Where am I now?
+2. What folders can I see?
+3. What files are inside data/raw?
+4. How do I move back to the project folder?
